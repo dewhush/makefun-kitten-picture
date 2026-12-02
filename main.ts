@@ -1,4 +1,4 @@
-// Cutest Kitten Picture Showdown — copies entry.png (beside this file) to the output dir
+// Cutest Kitten Picture Showdown — entrypoint that copies entry.png (beside this file) to the output dir.
 import { copyFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
